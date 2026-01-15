@@ -1,0 +1,57 @@
+.header {
+    border-bottom: 1px solid #cccccc;
+
+}
+
+.header__inner {
+    margin: 0 auto;
+    padding: 20px 15px;
+    max-width: 1230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__logo {
+    text-decoration: none;
+    font-size: 24px;
+    color: #877159;
+}
+
+.contact-form__heading {
+    text-align: center;
+    color: #877159;
+    
+}
+
+.form {
+    text-align: center;
+    color: #877159;
+}
+
+.form__group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.form__group-title {
+    margin-right: 16px;
+    margin-left: center;
+    width: 150px;
+    text-align: left;
+    
+}
+
+.form__group-content {
+    display: flex;
+    gap: 16px;
+    
+}
+
+
+
+
+.form__label--required {
+    color: #ff0000;
+}
